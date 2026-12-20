@@ -1,0 +1,11 @@
+Item,Value
+Records in CSV file,"1,048,575"
+Records stated on the Kaggle page,"1,191,264"
+Exact duplicates removed,"65,556"
+Unique records,"983,019"
+Classes,34
+Predictors (full / reduced),46 / 39
+TUNE partition (ablation and tuning),"245,754"
+EVAL partition (5-fold CV),"737,265"
+Rarest class (Uploading_Attack) all / tune / eval,23 / 6 / 17
+Rows with conflicting labels,0

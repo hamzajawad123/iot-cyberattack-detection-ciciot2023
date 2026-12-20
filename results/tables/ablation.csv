@@ -1,0 +1,17 @@
+model,config,n_features,f1_mean,f1_std,accuracy,rare_recall,benign_fpr,fit_seconds
+DecisionTree,baseline,46,0.8135,0.0094,0.9912,0.3974,0.0786,2.2357
+DecisionTree,reduced,39,0.8231,0.0154,0.9912,0.436,0.0786,1.7418
+DecisionTree,weighted,46,0.8125,0.0036,0.9887,0.539,0.159,2.6352
+DecisionTree,reduced+weighted,39,0.8139,0.004,0.9888,0.5538,0.1597,2.2783
+RandomForest,baseline,46,0.674,0.0049,0.9884,0.0,0.0108,7.9023
+RandomForest,reduced,39,0.6832,0.0042,0.9893,0.0,0.0114,6.9286
+RandomForest,weighted,46,0.7063,0.0168,0.9879,0.1056,0.0289,8.2595
+RandomForest,reduced+weighted,39,0.7116,0.0155,0.9886,0.1139,0.0273,8.3532
+XGBoost,baseline,46,0.7231,0.0051,0.9907,0.0528,0.05,72.363
+XGBoost,reduced,39,0.7155,0.01,0.9907,0.037,0.0536,63.1305
+XGBoost,weighted,46,0.7955,0.0121,0.99,0.3909,0.135,42.8626
+XGBoost,reduced+weighted,39,0.7787,0.0105,0.9902,0.2628,0.1329,39.3399
+LightGBM,baseline,46,0.6352,0.0131,0.9637,0.0688,0.1991,17.5916
+LightGBM,reduced,39,0.6079,0.0054,0.953,0.0889,0.2321,17.0905
+LightGBM,weighted,46,0.6814,0.0042,0.9829,0.0454,0.251,20.6341
+LightGBM,reduced+weighted,39,0.6718,0.0176,0.9711,0.0787,0.2625,20.382

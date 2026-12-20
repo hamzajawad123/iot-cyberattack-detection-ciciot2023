@@ -1,0 +1,5 @@
+model,train_macro_f1,test_macro_f1,gap,fit_seconds_mean,predict_ms_per_1000,model_size_mb,rounds_trees_or_depth
+DecisionTree,0.9557,0.8558,0.0999,8.1,0.138,1.1,22
+RandomForest,0.8648,0.8391,0.0257,117.2,22.593,117.8,250
+XGBoost,0.9253,0.8324,0.0929,28.4,2.338,5.0,112
+LightGBM,0.9937,0.7294,0.2643,209.9,196.352,10.9,110

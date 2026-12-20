@@ -1,0 +1,9 @@
+category,records,recall,precision
+Benign,18357,0.955,0.8993
+BruteForce,243,0.4979,0.6648
+DDoS,526691,0.9998,0.9999
+DoS,133276,0.9996,0.9996
+Mirai,44047,0.9995,0.999
+Recon,5959,0.7954,0.868
+Spoofing,8289,0.8301,0.8833
+Web-based,403,0.5211,0.6325

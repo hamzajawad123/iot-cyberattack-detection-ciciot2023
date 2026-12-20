@@ -1,0 +1,5 @@
+model,config,trials_completed,trials_pruned,minutes,best_cv_macro_f1,weight_power,boosting_rounds,best_params
+DecisionTree,reduced,28,32,3.7,0.8246,,,"{""criterion"": ""gini"", ""max_depth"": 22, ""min_samples_leaf"": 1, ""max_features"": null}"
+RandomForest,reduced+weighted,13,3,31.1,0.8153,0.95,,"{""n_estimators"": 250, ""max_depth"": 36, ""min_samples_leaf"": 2, ""max_features"": 0.5, ""max_samples"": 0.41485}"
+XGBoost,weighted,44,16,49.3,0.8391,0.707,112.0,"{""n_estimators"": 800, ""learning_rate"": 0.06985, ""max_depth"": 4, ""min_child_weight"": 0.15905, ""subsample"": 0.71812, ""colsample_bytree"": 0.8564, ""reg_lambda"": 0.12127, ""reg_alpha"": 7e-05, ""gamma"": 1.0629, ""max_bin"": 512}"
+LightGBM,weighted,25,11,102.9,0.7276,0.373,110.0,"{""n_estimators"": 800, ""learning_rate"": 0.0839, ""num_leaves"": 65, ""max_depth"": 11, ""min_child_samples"": 4, ""min_child_weight"": 0.21384, ""subsample"": 0.91927, ""subsample_freq"": 1, ""colsample_bytree"": 0.46879, ""reg_lambda"": 4.57972, ""reg_alpha"": 0.0, ""min_split_gain"": 0.37059, ""max_bin"": 255}"

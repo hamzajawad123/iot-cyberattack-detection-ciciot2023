@@ -1,0 +1,5 @@
+model,config,accuracy_mean,macro_precision_mean,macro_recall_mean,macro_f1_mean,weighted_f1_mean,benign_fpr_mean,attack_miss_rate_mean,rare_recall_mean,accuracy_std,macro_f1_std,weighted_f1_std,rare_recall_std,benign_fpr_std,train_macro_f1
+DecisionTree,reduced,0.99309,0.88154,0.84022,0.85583,0.99293,0.045,0.00273,0.55584,0.00016,0.01097,0.00016,0.09425,0.00533,0.95568
+RandomForest,reduced+weighted,0.99317,0.90766,0.80819,0.83911,0.99281,0.01836,0.00368,0.47079,0.00017,0.01279,0.00018,0.07685,0.00205,0.86484
+XGBoost,weighted,0.99278,0.83219,0.84301,0.83242,0.99292,0.08264,0.00178,0.51969,0.00034,0.00849,0.0003,0.06014,0.00836,0.92529
+LightGBM,weighted,0.99191,0.75976,0.72208,0.72941,0.99159,0.05023,0.00262,0.0318,0.00019,0.003,0.0002,0.0187,0.00292,0.99369

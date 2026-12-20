@@ -1,0 +1,5 @@
+model,pooled_accuracy,pooled_macro_f1,macro_f1_ci_low,macro_f1_ci_high,pooled_weighted_f1,pooled_rare_recall,benign_fpr,attack_miss_rate
+DecisionTree,0.99309,0.85709,0.84616,0.86585,0.99293,0.55583,0.045,0.00273
+RandomForest,0.99317,0.84034,0.8318,0.84707,0.99281,0.47123,0.01836,0.00368
+XGBoost,0.99278,0.83295,0.8233,0.84182,0.99292,0.51935,0.08264,0.00178
+LightGBM,0.99191,0.73008,0.72468,0.73496,0.99159,0.03155,0.05023,0.00262

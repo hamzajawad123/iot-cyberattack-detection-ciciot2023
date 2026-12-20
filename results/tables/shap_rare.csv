@@ -1,0 +1,6 @@
+class,rows,top_features
+Uploading_Attack,3,"IAT, Tot sum, syn_flag_number"
+Recon-PingSweep,6,"IAT, Min, Protocol Type"
+XSS,10,"IAT, syn_flag_number, Min"
+Backdoor_Malware,10,"IAT, Tot sum, syn_flag_number"
+CommandInjection,10,"IAT, ICMP, Tot sum"

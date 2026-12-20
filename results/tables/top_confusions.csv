@@ -1,0 +1,11 @@
+true_class,predicted_class,records,share_of_true_class
+MITM-ArpSpoofing,BenignTraffic,570,0.1083
+DNS_Spoofing,BenignTraffic,457,0.1511
+Recon-OSScan,BenignTraffic,410,0.2457
+MITM-ArpSpoofing,DNS_Spoofing,255,0.0484
+BenignTraffic,DNS_Spoofing,248,0.0135
+BenignTraffic,MITM-ArpSpoofing,239,0.013
+DNS_Spoofing,MITM-ArpSpoofing,229,0.0757
+Recon-PortScan,BenignTraffic,214,0.1532
+Recon-HostDiscovery,BenignTraffic,173,0.0767
+Recon-PortScan,Recon-OSScan,138,0.0988

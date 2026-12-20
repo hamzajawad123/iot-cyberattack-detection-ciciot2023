@@ -1,0 +1,7 @@
+model_a,model_b,macro_f1_diff_a_minus_b,ci_low,ci_high,bootstrap_p,significant_95
+DecisionTree,RandomForest,0.01652,0.00834,0.02463,0.002,True
+DecisionTree,XGBoost,0.02393,0.01486,0.03272,0.0,True
+DecisionTree,LightGBM,0.1265,0.1166,0.13693,0.0,True
+RandomForest,XGBoost,0.00741,-0.00064,0.01567,0.068,False
+RandomForest,LightGBM,0.10998,0.10152,0.11774,0.0,True
+XGBoost,LightGBM,0.10258,0.09222,0.11214,0.0,True

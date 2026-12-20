@@ -1,0 +1,5 @@
+model,refit_seconds,peak_ram_gb_fit,peak_gpu_mib_fit,peak_ram_gb_predict10k,same_predictions_pct,file,file_mb
+DecisionTree,8.8227,0.0001,0.0,0.0,100.0,models/decisiontree_fold0.joblib,0.0966
+RandomForest,117.0147,0.2127,0.0,0.0,100.0,models/randomforest_fold0.joblib,17.5252
+XGBoost,27.9348,0.2414,382.0,0.0,100.0,models/xgboost_fold0.json,5.7065
+LightGBM,305.1019,0.3908,0.0,0.0,99.861,models/lightgbm_fold0.txt,10.8839
