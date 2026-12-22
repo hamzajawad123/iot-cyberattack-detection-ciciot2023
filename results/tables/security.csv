@@ -1,3 +1,3 @@
 cipher,records,plaintext_bytes,ciphertext_bytes,size_overhead_pct,encrypt_us_per_record,decrypt_us_per_record,encrypt_records_per_s,decrypt_records_per_s,plain_ms_per_1000,added_ms_per_1000,secure_ms_per_1000,same_predictions_pct,tampered_rejected_pct,wrong_id_rejected_pct,wrong_key_rejected_pct,tamper_tests
-AES-128-GCM,20000,156,184,17.9487,1.8494,1.5084,540718.2176,662934.5441,0.1221,1.5084,1.6306,100.0,100.0,100.0,100.0,5000
-AES-256-GCM,20000,156,184,17.9487,1.7741,1.4096,563678.4755,709409.512,0.1221,1.4096,1.5318,100.0,100.0,100.0,100.0,5000
+AES-128-GCM,20000,156,184,17.9487,2.0565,1.2904,486266.1304,774966.1446,0.1189,1.2904,1.4093,100.0,100.0,100.0,100.0,5000
+AES-256-GCM,20000,156,184,17.9487,1.8664,1.435,535793.5401,696869.7933,0.1189,1.435,1.5539,100.0,100.0,100.0,100.0,5000
